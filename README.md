@@ -2,13 +2,11 @@
 
 An interactive Power BI dashboard analyzing a public dataset of **9,645 Prime Video titles (1924-2021)**. The project covers data cleaning in Power Query, KPI cards, and visuals that break down the catalog by type, genre, rating, country and release year.
 
-> **Note:** This is an independent personal project built on a public dataset for learning and portfolio purposes. It is not affiliated with, endorsed by, or built for Amazon or Prime Video.
-
 ---
 
 ## Dashboard Preview
 
-![Dashboard](images/dashboard.png)
+![Dashboard]("C:\Users\bindu\OneDrive\Pictures\Screenshots\Dashboard.png")
 
 *(Add a full-page screenshot of the dashboard to an `images` folder and keep the file name above.)*
 

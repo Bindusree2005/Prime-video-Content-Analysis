@@ -6,9 +6,8 @@ An interactive Power BI dashboard analyzing a public dataset of **9,645 Prime Vi
 
 ## Dashboard Preview
 
-![Dashboard]("C:\Users\bindu\OneDrive\Pictures\Screenshots\Dashboard.png")
+![Dashboard](images/Dashboard.png)
 
-*(Add a full-page screenshot of the dashboard to an `images` folder and keep the file name above.)*
 
 ---
 

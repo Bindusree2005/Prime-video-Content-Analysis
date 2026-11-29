@@ -6,7 +6,7 @@ An interactive Power BI dashboard analyzing a public dataset of **9,645 Prime Vi
 
 ## Dashboard Preview
 
-![Dashboard](images/Dashboard.png)
+![Dashboard](Dashboard.png)
 
 
 ---
